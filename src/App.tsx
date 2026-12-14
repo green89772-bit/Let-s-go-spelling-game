@@ -839,7 +839,7 @@ export default function App() {
   const downloadStandaloneHtml = () => {
     playClick();
     const link = document.createElement('a');
-    link.href = '/hero-word-battle.html';
+    link.href = './hero-word-battle.html';
     link.download = 'hero-word-battle-grade2.html';
     document.body.appendChild(link);
     link.click();
